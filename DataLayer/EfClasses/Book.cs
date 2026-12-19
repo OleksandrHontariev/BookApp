@@ -18,9 +18,13 @@ namespace DataLayer.EfClasses
         //-----------------------------------
         //relationships
 
-        public PriceOffer? Promotion { get; set; }
-        public ICollection<Review>? Reviews { get; set; }
-        public ICollection<Tag>? Tags { get; set; }
-        public ICollection<BookAuthor> AuthorLinks { get; set; } = null!;
+        /*
+            Колекційні навігаційні властивості майже ніколи не роблять nullable.
+            Їх ініціалізують порожньою колекцією: 
+        */
+        public PriceOffer Promotion { get; set; } = null!;
+        public ICollection<Review> Reviews { get; set; } = [];
+        public ICollection<Tag> Tags { get; set; } = [];
+        public ICollection<BookAuthor> AuthorLink { get; set; } = [];
     }
 }

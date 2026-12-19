@@ -21,7 +21,7 @@ namespace ServiceLayer.BookServices.QueryObjects
                     ? null
                     : book.Promotion.PromotionalText,
                 AuthorsOrdered = string.Join(", ",
-                    book.AuthorLinks
+                    book.AuthorLink
                         .OrderBy(ba => ba.Order)
                         .Select(ba => ba.Author.Name)),
                 ReviewsCount = (book.Reviews ?? Enumerable.Empty<Review>()).Count(),

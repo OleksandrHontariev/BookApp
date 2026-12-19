@@ -15,7 +15,7 @@ namespace ServiceLayer.DatabaseServices.Concrete
                 Price = 220,
                 Tags = new List<Tag> { new Tag { TagId = "Quantum Entanglement" } }
             };
-            book4.AuthorLinks = new List<BookAuthor>
+            book4.AuthorLink = new List<BookAuthor>
             {
                 new BookAuthor {
                     Author = new Author { Name = "Future Person" },

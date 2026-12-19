@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="BookApp/BookApp.csproj" />
+  <Project Path="BookAppConsole/BookAppConsole.csproj" />
   <Project Path="DataLayer/DataLayer.csproj" />
   <Project Path="ServiceLayer/ServiceLayer.csproj" />
 </Solution>

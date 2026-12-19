@@ -47,10 +47,10 @@ namespace ServiceLayer.DatabaseServices.Concrete
             };
 
             byte i = 0;
-            book.AuthorLinks = new List<BookAuthor>();
+            book.AuthorLink = new List<BookAuthor>();
             foreach (var author in bookInfoJson.authors)
             {
-                book.AuthorLinks.Add(
+                book.AuthorLink.Add(
                     new BookAuthor
                     {
                         Book = book,
